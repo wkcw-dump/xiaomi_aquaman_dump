@@ -1,0 +1,20 @@
+## aquaman-user 9 PI 998 release-keys
+- Manufacturer: xiaomi
+- Platform: gxl
+- Codename: aquaman
+- Brand: Xiaomi
+- Flavor: aquaman-user
+- Release Version: 9
+- Kernel Version: 
+- Id: PI
+- Incremental: 998
+- Tags: release-keys
+- CPU Abilist: armeabi-v7a,armeabi
+- A/B Device: false
+- Treble Device: true
+- Locale: en-US
+- Screen Density: 320
+- Fingerprint: Xiaomi/aquaman/aquaman:9/PI/998:user/release-keys
+- OTA version: 
+- Branch: aquaman-user-9-PI-998-release-keys
+- Repo: xiaomi_aquaman_dump

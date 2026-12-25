@@ -1,0 +1,304 @@
+# All blobs are from "aquaman-user 9 PI 998 release-keys" and are pinned with sha1sum values
+
+# Audio
+vendor/lib/soundfx/libaudiopreprocessing.so|b73d0314c53994ca2e1c31df6ab31d1e53ca5f0b
+
+# Audio-Hardware
+vendor/bin/hw/android.hardware.audio@2.0-service|387aab3d1397e75a16bdabc156e5043d8086b85d
+vendor/etc/init/android.hardware.audio@2.0-service.rc|a4ca22a058b71959f826b1b8616922c1f5588dd8
+vendor/lib/hw/android.hardware.audio.effect@4.0-impl.so|2f153c7f81ca54855d689f0308615ac2d628abef
+vendor/lib/hw/android.hardware.audio@4.0-impl.so|1ccd36df15daa60636dd1bb49cd818e50e279593
+vendor/lib/hw/audio.primary.amlogic.so|277d0fd978c1c1a171f56df042431b737bfa5bd6
+vendor/lib/hw/audio.primary.default.so|e9e0207e43a29dc513af606ee78f6f5f834c7ea9
+vendor/lib/hw/audio.r_submix.default.so|e6b9b1ef75b5cad59da9b415c56ee21e16175e30
+vendor/lib/hw/audio.usb.default.so|1291237e7c44c94a54e3858902098d51bb8145a6
+vendor/lib/libHwAudio_dcvdec.so|3c92dbcadd48412f3cd5790ee8517de9c0ca4a46
+vendor/lib/libHwAudio_dtshd.so|1ce81eca4e6811094a395fad713b4ef237598e46
+
+# Bluetooth
+vendor/bin/hw/android.hardware.bluetooth@1.0-service|7c69423870f8b4ad5ceae7ad130d388baaab9e6c
+vendor/etc/bluetooth/auto_pairing.conf|7dbff0ed5e143ffc69a87c7c5cc05b1a7fa9bffb
+vendor/etc/bluetooth/blacklist.conf|b737cbdbdbb02a8dfd28cac8669f0277759adfa6
+vendor/etc/bluetooth/ble_sound.ogg|4c99dcba454ec60999b9d3ff43e78d951731f86e
+vendor/etc/bluetooth/bt_rc_name.conf|258c5f8605b95a81433b8f76553e54f55d57b106
+vendor/etc/bluetooth/rtkbt.conf|05f194172886033dfd85db8c74602d1ee398c936
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_00_Update.bin|4f73fe190b8c6b8857d334220baeb4e7588f3426
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_0e_Update.bin|2b85ff86487ce8e0ca91bc4aefebbbed51577ee9
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_0f_Update.bin|11d514e398ce15efa65fec27badfb7e18ff6de2a
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_10_Update.bin|12b2fdcc1a72d1979d06d1aa822279501298ff83
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_12_Update.bin|bc6c54a512b8d6700f005e8cc6ef8e5011806320
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_13_Update.bin|983ecff7d66805649b9797afef2e8b9aeaaf6d14
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_14_Update.bin|01b00a64d9efd4216381b0531f455c408337ab38
+vendor/etc/init/android.hardware.bluetooth@1.0-service.rc|138100cfb49a9ab2a6aaf15878b8fd2473f3ed34
+vendor/lib/hw/android.hardware.bluetooth@1.0-impl.so|724638056d340f9381f094aa2ad029345b1683b1
+vendor/lib/libbt-vendor.so|a87b44f4fb7f82a6bc81737726fc32200093265f
+
+# Camera
+vendor/bin/hw/android.hardware.camera.provider@2.4-service|ebdea5526910edec454a2aa9e921945eed9d2149
+vendor/etc/init/android.hardware.camera.provider@2.4-service.rc|c7a00f6667e8e9b6af1b355c5cdb48d57cc6779f
+vendor/lib/hw/android.hardware.camera.provider@2.4-impl.so|2f562fcd194b67ce8cd53d1ee0b04c9ee234c7b3
+vendor/lib/hw/camera.amlogic.so|775b963a846a23d680f39db2a4932286ee255af6
+
+# Configstore
+vendor/bin/hw/android.hardware.configstore@1.1-service|1d598ca58cd0ce6ed5ce47c8b746c7c4a8523acb
+vendor/etc/init/android.hardware.configstore@1.1-service.rc|80e7bfbb733401116b4a1d569d610d3729edfa25
+
+# DRM
+vendor/lib/liboemcrypto.so|455bad229e852aaf02b47c1d78cc2255f0ee1693
+
+# DRM-HDCP
+vendor/bin/hdcp_tx22|47ad3610ecd392a71dfb8a35e261163c1b6ca093
+
+# DRM-Hardware
+vendor/bin/hw/android.hardware.drm@1.0-service|963efb74b8a099882b68276b1b2b3ea4ed96cd00
+vendor/bin/hw/android.hardware.drm@1.1-service.clearkey|b4c19c6cc65f1039df379484266dc57db2f0bdb4
+vendor/bin/hw/android.hardware.drm@1.1-service.widevine|ab2e8ca52e6682cf41a988873695f024b7c1613c
+vendor/etc/init/android.hardware.drm@1.0-service.rc|90c6c5dacb0f2866331c80d5b451cdd13f3e3130
+vendor/etc/init/android.hardware.drm@1.1-service.clearkey.rc|acf0c3c835d4cf105b8832b9fd16046042aad629
+vendor/etc/init/android.hardware.drm@1.1-service.widevine.rc|a1a626eb03245ebc9988c39455590d35d10e0d7a
+vendor/lib/hw/android.hardware.drm@1.0-impl.so|48b334d7a5bf2e20b91c28ccb99e4d3755bfc48e
+
+# DRM-Widevine
+vendor/lib/libwvhidl.so|ed699ca66c4c5802377dc453620e5a4048370242
+vendor/lib/mediadrm/libdrmclearkeyplugin.so|ee248ceccb7512c1e4d907fe519a46900fae41d3
+vendor/lib/mediadrm/libnetflixplugin.so|7b33cbc1b76df958b88b99bb676dfe94fdffb534
+vendor/lib/mediadrm/libplayreadymediadrmplugin.so|af69ec62857a08f4ff902aa003b98caf0a3844e5
+
+# Display-Hardware
+vendor/bin/hw/android.hardware.graphics.allocator@2.0-service|de1a2ff4faa7523ea3a987ea3c764b4319eeec32
+vendor/bin/hw/android.hardware.graphics.composer@2.2-service|213df977e36ed519ad4c9b520cafd0f8a8f2a9f0
+vendor/bin/hw/android.hardware.memtrack@1.0-service|e078ecbf2ae36ef95611a6a36fe64ef856725e53
+vendor/etc/init/android.hardware.graphics.allocator@2.0-service.rc|c4ffe1f25345db6243ae1444c9f9711e265e7084
+vendor/etc/init/android.hardware.graphics.composer@2.2-service.rc|4c724bde3df617c6b749e30d8a6cc18c8fe98a70
+vendor/etc/init/android.hardware.memtrack@1.0-service.rc|97170c1b52807f07c7ed69468b36dec08860e164
+vendor/lib/hw/android.hardware.graphics.allocator@2.0-impl.so|a28fd2f644fa16b1a211a159ddd14df428a98831
+vendor/lib/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so|8a003f5682e7bf42f44624b2df20485a4bbd56fe
+vendor/lib/hw/android.hardware.memtrack@1.0-impl.so|1f88411d3664e5de599940fdf247af8bc3015948
+vendor/lib/hw/gralloc.amlogic.so|ca325b8666e0c784e6262d773931de7063926b6c
+vendor/lib/hw/gralloc.default.so|e76e44a9416406eabe93bb9a10445a5b74c10f79
+vendor/lib/hw/hwcomposer.amlogic.so|5da5b692ff808a35ff2d3d59d857ea1e9cf33a0b
+vendor/lib/hw/memtrack.amlogic.so|a7d96ce192463a3465f7a92188c5e358b8eabbb4
+
+# Firmware
+vendor/etc/firmware/firmware.le|95f36564e872d45c2b562282d41521feab36ed23
+vendor/firmware/rtl8821cs_config|69f212c2894c80a23445e3dbff1a881fbd06797d
+vendor/firmware/rtl8821cs_fw|4672b8d208c55a2d9ca702ff3f309f576dc59cf0
+
+# GPS
+
+# GPS-Hardware
+
+# Gatekeeper
+vendor/bin/hw/android.hardware.gatekeeper@1.0-service|c561601576ea594fa3b7a798b17a53b94788c3bb
+vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc|14787a28eab3435381646dde6e92e6d286a69fe2
+vendor/lib/hw/android.hardware.gatekeeper@1.0-impl.so|573ef8177c19446b8b9659bf66485ca56a446b10
+vendor/lib/hw/gatekeeper.amlogic.so|f6458892e79d844df5ce204b94a856455b45b985
+
+# Google
+vendor/etc/permissions/android.software.google_atv.xml|69eb0b64bb1b69d46cf4568f08a635196ed92232
+
+# Graphics
+vendor/lib/egl/libGLES_mali.so|74dda3a54616b4b6187f24a9ddac88d5d06275e4
+
+# Health
+vendor/bin/hw/android.hardware.health@2.0-service|5d4e38c53807d8aef11ab314a4fe4102827702b8
+vendor/bin/hw/android.hardware.health@2.0-service.override|5d4e38c53807d8aef11ab314a4fe4102827702b8
+vendor/etc/init/android.hardware.health@2.0-service.rc|cdb3a82863c177181cb2b7c11203d0e3e74d61a9
+
+# Keymaster
+vendor/bin/hw/android.hardware.keymaster@3.0-service|1da39dfca40cbd899f2b4470315b5ed667e837e8
+vendor/etc/init/android.hardware.keymaster@3.0-service.rc|b0452f92b1f0ae823e928890a6e4ece25473e7be
+vendor/lib/hw/android.hardware.keymaster@3.0-impl.so|6f5b4fd07226056baf6b107d5bf9f1206a6cf96d
+vendor/lib/hw/keystore.amlogic.so|9b688672a41a36e2e07f3674a75632b9013159eb
+vendor/lib/libkeymaster3device.so|de306b5efc373c56257b57b8998192b6a9c87492
+vendor/lib/libkeystore-engine-wifi-hidl.so|43dfca717a8e43f4776c761d4e6bb9f53aec4c76
+vendor/lib/libkeystore-wifi-hidl.so|4cf0e184cbf42f5a8c50a27f74d183fd3ccffbb5
+
+# Lights
+vendor/bin/hw/android.hardware.light@2.0-service|93442987066ae9c743301bdd08daf39a2f843034
+vendor/etc/init/android.hardware.light@2.0-service.rc|07d06f7a72eb402c9a4fd8375eb418d911718c8a
+vendor/lib/hw/android.hardware.light@2.0-impl.so|52ff0aca8f8b21248968f38dfbabb176b04e504e
+vendor/lib/hw/lights.amlogic.so|46796f3ee807e1cdb01c19feceb95a6fd3d4e96f
+
+# Listen
+vendor/lib/hw/android.hardware.soundtrigger@2.0-impl.so|29abe15aa145da277b2d881a14e6cb607faaaf04
+vendor/lib/hw/android.hardware.soundtrigger@2.1-impl.so|626783d7bd52c567ad563270361d4fe8d1b949ef
+
+# Media
+
+# Media-Hardware
+vendor/lib/libOmxCore.so|1a94af0c6583fedfe46d6e618a7ec8a2ec373603
+vendor/lib/libstagefrighthw.so|bee5000702a106821108e2cbc09b79b9eae4d819
+
+# Perf
+
+# Postprocessing
+
+# Power-Hardware
+vendor/bin/hw/android.hardware.power@1.0-service|3456fb68e7b3d1ed412558068b2ea4266fb3fbcc
+vendor/etc/init/android.hardware.power@1.0-service.rc|af920aba66af1e4753e1a8e3b5a08fdd18ea27a9
+vendor/lib/hw/android.hardware.power@1.0-impl.so|c347cbd661185e3c13dbb4d2d2348d620d38b57a
+vendor/lib/hw/power.amlogic.so|1e8d24d8ba3f20565f1d0ca0d5aae22d5a48a2e3
+vendor/lib/hw/power.default.so|475e9e181162f4c9297cb482fd59030a3a8ed208
+
+# QMI
+
+# Radio
+
+# Sensors
+
+# Thermal
+vendor/bin/hw/android.hardware.thermal@1.0-service|153ca15a04ee5b456b51ed3d1e45e3e5edc4ed7c
+vendor/etc/init/android.hardware.thermal@1.0-service.rc|83a76be56b9b0843ff3f2c06186c63156a459acb
+vendor/lib/hw/android.hardware.thermal@1.0-impl.so|43343bc66e0f69aa6da4f1920ca6a7e352675013
+
+# Thermal-Hardware
+vendor/lib/hw/thermal.amlogic.so|175683a81bae9697fd3c59615998ed91bb7163ef
+
+# Time
+
+# Vibrator
+vendor/lib/hw/vibrator.default.so|ee24e4525b47a1a47d6625312be89e89373ebd43
+
+# WiFi
+vendor/bin/hw/android.hardware.wifi@1.0-service|b12c90b70b3575f470fa632c6545b02a2c0ca271
+vendor/etc/init/android.hardware.wifi@1.0-service.rc|6198df2cf056ea3f3f7b4ac73144f24573a17faf
+
+# Misc
+-vendor/app/SubTitle/SubTitle.apk|34d783569ab09e8f53ae664e1570d63c018bbcfc
+vendor/bin/droidvold|d5637a67853affb9b0d05a6da77556aeba074641
+vendor/bin/esplayer|be92f1e7faedd3c3a3915ba7ec46ef1bfc526979
+vendor/bin/hdmicecd|f8cec1bf7c30ecd8b6786eac7a55b869e926c625
+vendor/bin/hw/android.hardware.tv.cec@1.0-service|80daa62576c52d5bae270b5a46fbf7009e1e9ea7
+vendor/bin/misysdiagnose|09a7f39b8f495d5a883a1b3f62d1b0dcf81ccf75
+vendor/bin/oemcrypto_test_aml|604fc7cf11ac0dfd8bbf149e198dea983d5296e1
+vendor/bin/rc_server|b088c3a55a2b04ce9ba44364555dcf94a9670291
+vendor/bin/remotecfg|6402197c0787419db53391aedf50152566d07cc8
+vendor/bin/secmem_test|4e0e72cf2b9cc26f6474087526ca3a0da37b9f81
+vendor/bin/systemcontrol|762e085d8ff59e1c20dbc8b56fa9b82469f06f9d
+vendor/bin/tee-supplicant|2c3c677d5880817be2e34d8cc971f587284afd1d
+vendor/bin/tee_hdcp|cbc6118c7820f0ae51d8ddb079d64a9e3491ed7f
+vendor/bin/tee_preload_fw|cf7574e36cb1b2c341f5a9044a32460be0ff2891
+vendor/bin/tee_provision|246418ac2d7f1fef3b14ca7c57470ab4b36fbed1
+vendor/etc/bootvideo|aeb140e10506aa50e2242927483a5a79d094376a
+vendor/etc/bootvideo.zip|0cb753f359409674743f144cecabc88ff54a4cdd
+vendor/etc/default_wallpaper.png|3b027603994bc3525118db9b811af12ae8d3d520
+vendor/etc/drm/playready/bgroupcert.dat|da39a3ee5e6b4b0d3255bfef95601890afd80709
+vendor/etc/drm/playready/zgpriv.dat|da39a3ee5e6b4b0d3255bfef95601890afd80709
+vendor/etc/drm/playready/zgpriv_protected.dat|da39a3ee5e6b4b0d3255bfef95601890afd80709
+vendor/etc/hearing_aid_audio_policy_configuration.xml|8b4afbfb810e2243f60700bb4c1fad2ac0dbcaca
+vendor/etc/init/android.hardware.tv.cec@1.0-service.rc|75f4749c2f7e7e803ea7bea3d5aa58b4223dc967
+vendor/etc/init/droidvold.rc|b803126429c5681fc20f709be1b8769d0e99d9a6
+vendor/etc/init/hdmicecd.rc|079ff4029af62dcc27056777ba8d47edd3db3c8e
+vendor/etc/init/rc_server.rc|4ace57d7a53b0e0969b3706cf1a1bf3545c769f9
+vendor/etc/init/systemcontrol.rc|b34552fe99e0bb95658ef9281ffbd80a88ad7613
+vendor/etc/init/tee-supplicant.rc|2d3ad4f23939874c2f3046b7550f4ea3455333d7
+vendor/etc/init/tee_hdcp.rc|5f43e06105bef4e95ac0696414fa49d4ef28faae
+vendor/etc/lowmemorykiller.txt|7c5f0313a89cdfa97cb18ccff35c87c024a2106c
+vendor/etc/lowmemorykiller_2G.txt|a07efcca33378015503c2436e242242e8f9da655
+vendor/etc/lowmemorykiller_512M.txt|7cecd47af5cd33bef29d047526c1733b9f80986a
+vendor/etc/mesondisplay.cfg|d14c0e72d2020af4b4121891edd7e35c54082d3c
+vendor/etc/msd_audio_policy_configuration.xml|dd7dcae40fe6e5e96ecf4445e720e7b68cb23294
+vendor/etc/nrdp_audio_platform_capabilities.json|fe3902c8cc6ac1e1e96545c7beb7ed570a05d97c
+vendor/etc/nrdp_platform_capabilities.json|747bdc20352eb9e45a582f36f545fb41efe6633e
+vendor/etc/permissions/droidlogic.software.core.xml|47747134395d51742c46b6e1fcdb840fa62bf6ba
+vendor/etc/permissions/droidlogic.software.netflix.xml|f9798f7873372120d392377a55a5fe61279a98a7
+vendor/etc/permissions/droidlogic.tv.software.core.xml|d061657e5e2b3f6fbf0c410965c254f479bc462f
+vendor/etc/rc_audio_policy_configuration.xml|420e6a31eeae2dc2e98045dbf5bc831002e5217f
+vendor/etc/remote.cfg|cec83a55a11673c25a1a2d9f1f1112b2c5c2a999
+vendor/etc/remote.tab1|60df126e05d4213e84bc27ce79185f52c344ccd0
+vendor/etc/remote.tab2|2155724f1f2ee77f8c15962777fde1711cb5903a
+vendor/etc/remote.tab3|b84b6ef7989df44494b5bbcc1ce38586985e791d
+vendor/etc/tvconfig/pq/pq.db|1cfed50b8a2eb9278a11b97560b6abc302cc289d
+vendor/etc/tvconfig/pq/pq_default.ini|e090d5abab80ddb7da08206e9d82a077b4812aa5
+-vendor/framework/droidlogic-tv.jar|d3bb32e685451b91dae5ac4bef7ea5d1acfd8911
+-vendor/framework/droidlogic.jar|1e842faab796b1c9ae952f8315e3bc4a45a81a5c
+vendor/lib/firmware/video/h264_enc.bin|f93aa3bb8702bbeaf5b708b441a32d13acc05f86
+vendor/lib/firmware/video/video_ucode.bin|f0033efc6c819f80a7c90fad09cf09918d09c3ce
+vendor/lib/hw/android.hardware.tv.cec@1.0-impl.so|4c4560baaa6642d1c13dc21e12e9949ca1b39eea
+vendor/lib/hw/hdmi_cec.amlogic.so|d1b661f181ac77f811d0afffdb02b1115d2d5d6d
+vendor/lib/hw/screen_source.amlogic.so|127a0ce9d50f31c30a01bf55cba1e93e1cdae5b9
+vendor/lib/hw/tv_input.default.so|f0c83fbba195c27f12304b2e0edec3ede936e60a
+vendor/lib/libamadec.so|0ddde7ae4c9ed33aadd8921180c8fad6ebf3e747
+vendor/lib/libamaudioutils.so|75b2b10d29278942ae3732b7102b87e32699bee6
+vendor/lib/libamavutils.so|e11b25a1d9a9842e9bb95cef736b988dca2c8bd1
+vendor/lib/libamavutils_alsa.so|76b615a4bd3c2855ec0781a472a8f42d052aac39
+vendor/lib/libamffmpeg.vendor.so|fdf387c4594fdc1c0c65281c644d3d1ab04f597d
+vendor/lib/libamffmpegcodec.so|6a421572721337f209fd1a20608e3d1c380fbcb6
+vendor/lib/libamgralloc_ext.so|17b36ab5dcf647328feae86e3b35a23036730a75
+vendor/lib/libamlaudiorc.so|f33d948bf1e8f0981c0741dff44b3dd5505fd284
+vendor/lib/libammediaext.so|4adadd95115782fcbd053eab9d42b377ac8d3aae
+vendor/lib/libam_adp.so|34f51fb027e700fa42b31d08e6c3e85743c23b7a
+vendor/lib/libam_mw.so|87faa6e82c2e81e6b3e07af5d0d9bca6f1c84262
+vendor/lib/libavenhancements.so|36d3fa998c0430012f892d4aa3d913b819fb236e
+vendor/lib/libdatachunkqueue_alt.so|50e4e1d185ad73e51a158a9ea9ec4bc44eb572b3
+vendor/lib/libdisplaysetting.so|85e00a7d2549202997527d4bc49b75ddccbf0753
+vendor/lib/libdroidaudiospdif.so|2ce2b6c908ee2c69f8b619f8189c1405d7249ef9
+vendor/lib/libdroidblkid.so|872bd18128bd6bce1a39be2021091395a462d915
+vendor/lib/libdroiduuid.so|fbf8976deac2939bed423a255e45bcc0728a1300
+vendor/lib/libfaad.so|5e42f427f7c92c7609584869a1b6befa8b8311ec
+vendor/lib/libfpscalculator_alt.so|b47359898ec495b869c3d814a6631d2445fd0ee6
+vendor/lib/libge2d.so|97623f894118a001f14978e8178d35548ec80e8f
+vendor/lib/libhdmicec.so|8c2d7fac77d4f1082bcbe541b687b841594c46b1
+vendor/lib/libhdmicec_jni.so|cf5df1cf9ebc314565e6bc1528e631a1d53fc931
+vendor/lib/libhwminijail.so|6317d2829bec22cc8608ae0aaae75033dad34af1
+vendor/lib/libicuuc_vendor.so|ba7b71b6c9be1fec7b1827131f767d7d710f9242
+vendor/lib/libjniuevent.so|2675277e7bd8b8ecaddfd162f95b47b067168c14
+vendor/lib/libmad.so|4f1fd66f3ec760034c810a71f0364eaf98f7208c
+vendor/lib/libms12api.so|c1b9653107bd07bf2eb5af141e0abb5af64cc3c1
+vendor/lib/libOmxAudio.so|1344cde35fa6332fad7d52cc5c3daa1977d56667
+vendor/lib/libOmxBase.so|b37d43efd6a4f412fb2a569943f9b15632d257c0
+vendor/lib/libOmxCoreSw.so|b090a68b85e5df76f3391180aeabc81cdf25b987
+vendor/lib/libOmxVideo.so|fc20beb1b813c57e4f1a5875ee79924ff304fb98
+vendor/lib/libomx_av_core_alt.so|1316022a588c06f1ec51139b9393691fb35d6919
+vendor/lib/libomx_clock_utils_alt.so|9e6840957acb6ac77755d5d8a6b7381a5f104040
+vendor/lib/libomx_framework_alt.so|bc368ab8b3fc864f762f8e2675db8551ae2cca43
+vendor/lib/libomx_timed_task_queue_alt.so|88d324b1c96c9790aaa0e352ea7c561a54ffbc66
+vendor/lib/libomx_worker_peer_alt.so|6c0e7971a161439a64e87e9841e5a18395877809
+vendor/lib/liboptimization.so|3d447829455d822d60b52016f11de650e47e7994
+vendor/lib/libplayready.so|9b365fa9c9de760f3267c1e2683325ef5d5aade6
+vendor/lib/libpqcontrol.so|5c53b8b528380489d3eed8d9d37087771533a6c5
+vendor/lib/libprovision.so|5bee4e21ac7b35cdf4ac005e142f918056adaea7
+vendor/lib/libremotecontrolserver.so|e638861df8957ecd95acff654aae2e5d3b5ab19e
+vendor/lib/libremotecontrol_jni.so|46e355cf473281b9b4c7de063c4a8426288e3d99
+vendor/lib/libsecmem.so|99202660f6a13523889409beda75ef33eaaa6e69
+vendor/lib/libstagefright_soft_amsoftdec.so|ff53d089b08b65e38033089a04e94690ab7a3c9f
+vendor/lib/libsubjni.so|a217ff7136c14afc39251ee09c9f7ca4596f42d3
+vendor/lib/libsystemcontrolclient.so|f640032e7a7daa36ccdfbb61f76d5283a726e8bf
+vendor/lib/libsystemcontrolservice.so|c7b85b7cc98ea1e3b9ec102831a16f6d939d5b01
+vendor/lib/libsystemcontrol_jni.so|dedcfdf8d5fec5615fea88eaf7e06af911cf9479
+vendor/lib/libteec.so|41824fca98d1edb7dfa45755f2e3ce7686b99339
+vendor/lib/libtee_load_video_fw.so|a85c4540672bd81840453c36bf9091961f86571b
+vendor/lib/libthreadworker_alt.so|2f293a261b084cec72a58df1714b5d112f1d7154
+vendor/lib/libtvbinder.so|3d75643181bda2fb0abab47ac529684b2a522674
+vendor/lib/libtvsubtitle_tv.so|583196aaeba88e69cf52dd64b9d766bf8eda1842
+vendor/lib/libtv_jni.so|965fa4c54dccd6a23d5f791a22539ff6e2c5c989
+vendor/lib/libwifi-hal-common-ext.so|a1838915238f431bb72a8a46c4cf88d5c324de18
+vendor/lib/libwifi-hal.so|7bd6a093b28f42c20c59a13ed094eb80abde30a4
+vendor/lib/libwifi-multihal.so|460ad777550640401d66ca465395d538013d45b0
+vendor/lib/libwifi-multiwifi.so|aa8ad10f323ecb0bd59e47c04ea34344774a0738
+vendor/lib/libzvbi.so|38e9ad016c35292adcc8d6e8d9d9412c84e42a79
+vendor/lib/optee.ko|5cf762749733f6f6d8fb6f5dbfdb6bbbe91fa37a
+vendor/lib/optee_armtz.ko|431320d454daa9cf408be00c429836f503adf711
+vendor/lib/soundfx/libavl.so|f600589086c539512377c0536ffeb5bd564f512d
+vendor/lib/soundfx/libbalance.so|b8c18f86f72087149854cae2b96ba3a3d0ca482a
+vendor/lib/soundfx/libhpeqwrapper.so|7837a4847b3169160fe5b92595abbc3afc129244
+vendor/lib/soundfx/libsrswrapper.so|ebc4f55e01e1e94e941e8032af4bea86e1e0add2
+vendor/lib/soundfx/libtreblebasswrapper.so|ab019b9f16eaa78ab3b9c76af8564c7ebb80ad60
+vendor/lib/soundfx/libvirtualsurround.so|91e33c0ec5e6e2033bc77a1ba5d58a3871d180ce
+vendor/lib/teetz/00d1ca22-1764-4e35-90aa-5b8c12630764.ta|0de1ae3658f3d4b7b99f249018476859b9e46a83
+vendor/lib/teetz/2c1a33c0-44cc-11e5-bc3b0002a5d5c51b.ta|3d5acc15524d4330833d5f024b918a6cb999dcdd
+vendor/lib/teetz/526fc4fc-7ee6-4a12-96e3-83da9565bce8.ta|d954b922582f5c72719411ef9263e262a9e66e25
+vendor/lib/teetz/8efb1e1c-37e5-4326-a5d68c33726c7d57.ta|ada1f87c4c707197484af3edc4e3ba5b2b888376
+vendor/lib/teetz/9a04f079-9840-4286-ab92e65be0885f95.ta|a95d754812b6e66e23607beb86a9e75338391076
+vendor/lib/teetz/e043cde0-61d0-11e5-9c260002a5d5c51b.ta|e05bdb55d9e06e1470fb50bf1edb6012ca680563
+vendor/lib/teetz/e92a43ab-b4c8-4450-aa12b1516259613b.ta|037cae5bc272214dfb40ddfa05930da9b45d6006
+vendor/lib/teetz/ff2a4bea-ef6d-11e6-89ccd4ae52a7b3b3.ta|b76a291a7e4ecf9c1c4e3a5686c967f36d65c4b9
+vendor/lib/vendor.amlogic.hardware.droidvold@1.0.so|cf7608083015d3d0c9725afda89fb09c4d6458ab
+vendor/lib/vendor.amlogic.hardware.hdmicec@1.0.so|7ec2761dcfc2f7de2ad023fe32216f4a48c5128c
+vendor/lib/vendor.amlogic.hardware.remotecontrol@1.0.so|f3ca11e87a5d20093c626a0c699e3fdd1848073a
+vendor/lib/vendor.amlogic.hardware.systemcontrol@1.0.so|f9cd23cb580d46895d12b26a9c44914dd4a2856f
+vendor/lib/vendor.amlogic.hardware.tvserver@1.0.so|2bcaa40c0fd051fafd4923f62ff180d7e9c06134
+vendor/package_config/config|e4af3c17c1ea9b63e474536a08ac1ce141fd563d
+-vendor/priv-app/droidlogic-res/droidlogic-res.apk|3803fd29557972d5e96fe6c271a8cb8497eee23e
+vendor/xbin/busybox|30db5e61b053adf9fe6c8bfd1e5a14a0f54d0290

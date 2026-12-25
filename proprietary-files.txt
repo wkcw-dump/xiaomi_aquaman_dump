@@ -1,0 +1,304 @@
+# All blobs from aquaman-user 9 PI 998 release-keys, unless pinned
+
+# Audio
+vendor/lib/soundfx/libaudiopreprocessing.so
+
+# Audio-Hardware
+vendor/bin/hw/android.hardware.audio@2.0-service
+vendor/etc/init/android.hardware.audio@2.0-service.rc
+vendor/lib/hw/android.hardware.audio.effect@4.0-impl.so
+vendor/lib/hw/android.hardware.audio@4.0-impl.so
+vendor/lib/hw/audio.primary.amlogic.so
+vendor/lib/hw/audio.primary.default.so
+vendor/lib/hw/audio.r_submix.default.so
+vendor/lib/hw/audio.usb.default.so
+vendor/lib/libHwAudio_dcvdec.so
+vendor/lib/libHwAudio_dtshd.so
+
+# Bluetooth
+vendor/bin/hw/android.hardware.bluetooth@1.0-service
+vendor/etc/bluetooth/auto_pairing.conf
+vendor/etc/bluetooth/blacklist.conf
+vendor/etc/bluetooth/ble_sound.ogg
+vendor/etc/bluetooth/bt_rc_name.conf
+vendor/etc/bluetooth/rtkbt.conf
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_00_Update.bin
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_0e_Update.bin
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_0f_Update.bin
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_10_Update.bin
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_12_Update.bin
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_13_Update.bin
+vendor/etc/bluetooth/Vendor_2717_Product_32b9_Attribute_a0_14_Update.bin
+vendor/etc/init/android.hardware.bluetooth@1.0-service.rc
+vendor/lib/hw/android.hardware.bluetooth@1.0-impl.so
+vendor/lib/libbt-vendor.so
+
+# Camera
+vendor/bin/hw/android.hardware.camera.provider@2.4-service
+vendor/etc/init/android.hardware.camera.provider@2.4-service.rc
+vendor/lib/hw/android.hardware.camera.provider@2.4-impl.so
+vendor/lib/hw/camera.amlogic.so
+
+# Configstore
+vendor/bin/hw/android.hardware.configstore@1.1-service
+vendor/etc/init/android.hardware.configstore@1.1-service.rc
+
+# DRM
+vendor/lib/liboemcrypto.so
+
+# DRM-HDCP
+vendor/bin/hdcp_tx22
+
+# DRM-Hardware
+vendor/bin/hw/android.hardware.drm@1.0-service
+vendor/bin/hw/android.hardware.drm@1.1-service.clearkey
+vendor/bin/hw/android.hardware.drm@1.1-service.widevine
+vendor/etc/init/android.hardware.drm@1.0-service.rc
+vendor/etc/init/android.hardware.drm@1.1-service.clearkey.rc
+vendor/etc/init/android.hardware.drm@1.1-service.widevine.rc
+vendor/lib/hw/android.hardware.drm@1.0-impl.so
+
+# DRM-Widevine
+vendor/lib/libwvhidl.so
+vendor/lib/mediadrm/libdrmclearkeyplugin.so
+vendor/lib/mediadrm/libnetflixplugin.so
+vendor/lib/mediadrm/libplayreadymediadrmplugin.so
+
+# Display-Hardware
+vendor/bin/hw/android.hardware.graphics.allocator@2.0-service
+vendor/bin/hw/android.hardware.graphics.composer@2.2-service
+vendor/bin/hw/android.hardware.memtrack@1.0-service
+vendor/etc/init/android.hardware.graphics.allocator@2.0-service.rc
+vendor/etc/init/android.hardware.graphics.composer@2.2-service.rc
+vendor/etc/init/android.hardware.memtrack@1.0-service.rc
+vendor/lib/hw/android.hardware.graphics.allocator@2.0-impl.so
+vendor/lib/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so
+vendor/lib/hw/android.hardware.memtrack@1.0-impl.so
+vendor/lib/hw/gralloc.amlogic.so
+vendor/lib/hw/gralloc.default.so
+vendor/lib/hw/hwcomposer.amlogic.so
+vendor/lib/hw/memtrack.amlogic.so
+
+# Firmware
+vendor/etc/firmware/firmware.le
+vendor/firmware/rtl8821cs_config
+vendor/firmware/rtl8821cs_fw
+
+# GPS
+
+# GPS-Hardware
+
+# Gatekeeper
+vendor/bin/hw/android.hardware.gatekeeper@1.0-service
+vendor/etc/init/android.hardware.gatekeeper@1.0-service.rc
+vendor/lib/hw/android.hardware.gatekeeper@1.0-impl.so
+vendor/lib/hw/gatekeeper.amlogic.so
+
+# Google
+vendor/etc/permissions/android.software.google_atv.xml
+
+# Graphics
+vendor/lib/egl/libGLES_mali.so
+
+# Health
+vendor/bin/hw/android.hardware.health@2.0-service
+vendor/bin/hw/android.hardware.health@2.0-service.override
+vendor/etc/init/android.hardware.health@2.0-service.rc
+
+# Keymaster
+vendor/bin/hw/android.hardware.keymaster@3.0-service
+vendor/etc/init/android.hardware.keymaster@3.0-service.rc
+vendor/lib/hw/android.hardware.keymaster@3.0-impl.so
+vendor/lib/hw/keystore.amlogic.so
+vendor/lib/libkeymaster3device.so
+vendor/lib/libkeystore-engine-wifi-hidl.so
+vendor/lib/libkeystore-wifi-hidl.so
+
+# Lights
+vendor/bin/hw/android.hardware.light@2.0-service
+vendor/etc/init/android.hardware.light@2.0-service.rc
+vendor/lib/hw/android.hardware.light@2.0-impl.so
+vendor/lib/hw/lights.amlogic.so
+
+# Listen
+vendor/lib/hw/android.hardware.soundtrigger@2.0-impl.so
+vendor/lib/hw/android.hardware.soundtrigger@2.1-impl.so
+
+# Media
+
+# Media-Hardware
+vendor/lib/libOmxCore.so
+vendor/lib/libstagefrighthw.so
+
+# Perf
+
+# Postprocessing
+
+# Power-Hardware
+vendor/bin/hw/android.hardware.power@1.0-service
+vendor/etc/init/android.hardware.power@1.0-service.rc
+vendor/lib/hw/android.hardware.power@1.0-impl.so
+vendor/lib/hw/power.amlogic.so
+vendor/lib/hw/power.default.so
+
+# QMI
+
+# Radio
+
+# Sensors
+
+# Thermal
+vendor/bin/hw/android.hardware.thermal@1.0-service
+vendor/etc/init/android.hardware.thermal@1.0-service.rc
+vendor/lib/hw/android.hardware.thermal@1.0-impl.so
+
+# Thermal-Hardware
+vendor/lib/hw/thermal.amlogic.so
+
+# Time
+
+# Vibrator
+vendor/lib/hw/vibrator.default.so
+
+# WiFi
+vendor/bin/hw/android.hardware.wifi@1.0-service
+vendor/etc/init/android.hardware.wifi@1.0-service.rc
+
+# Misc
+-vendor/app/SubTitle/SubTitle.apk
+vendor/bin/droidvold
+vendor/bin/esplayer
+vendor/bin/hdmicecd
+vendor/bin/hw/android.hardware.tv.cec@1.0-service
+vendor/bin/misysdiagnose
+vendor/bin/oemcrypto_test_aml
+vendor/bin/rc_server
+vendor/bin/remotecfg
+vendor/bin/secmem_test
+vendor/bin/systemcontrol
+vendor/bin/tee-supplicant
+vendor/bin/tee_hdcp
+vendor/bin/tee_preload_fw
+vendor/bin/tee_provision
+vendor/etc/bootvideo
+vendor/etc/bootvideo.zip
+vendor/etc/default_wallpaper.png
+vendor/etc/drm/playready/bgroupcert.dat
+vendor/etc/drm/playready/zgpriv.dat
+vendor/etc/drm/playready/zgpriv_protected.dat
+vendor/etc/hearing_aid_audio_policy_configuration.xml
+vendor/etc/init/android.hardware.tv.cec@1.0-service.rc
+vendor/etc/init/droidvold.rc
+vendor/etc/init/hdmicecd.rc
+vendor/etc/init/rc_server.rc
+vendor/etc/init/systemcontrol.rc
+vendor/etc/init/tee-supplicant.rc
+vendor/etc/init/tee_hdcp.rc
+vendor/etc/lowmemorykiller.txt
+vendor/etc/lowmemorykiller_2G.txt
+vendor/etc/lowmemorykiller_512M.txt
+vendor/etc/mesondisplay.cfg
+vendor/etc/msd_audio_policy_configuration.xml
+vendor/etc/nrdp_audio_platform_capabilities.json
+vendor/etc/nrdp_platform_capabilities.json
+vendor/etc/permissions/droidlogic.software.core.xml
+vendor/etc/permissions/droidlogic.software.netflix.xml
+vendor/etc/permissions/droidlogic.tv.software.core.xml
+vendor/etc/rc_audio_policy_configuration.xml
+vendor/etc/remote.cfg
+vendor/etc/remote.tab1
+vendor/etc/remote.tab2
+vendor/etc/remote.tab3
+vendor/etc/tvconfig/pq/pq.db
+vendor/etc/tvconfig/pq/pq_default.ini
+-vendor/framework/droidlogic-tv.jar
+-vendor/framework/droidlogic.jar
+vendor/lib/firmware/video/h264_enc.bin
+vendor/lib/firmware/video/video_ucode.bin
+vendor/lib/hw/android.hardware.tv.cec@1.0-impl.so
+vendor/lib/hw/hdmi_cec.amlogic.so
+vendor/lib/hw/screen_source.amlogic.so
+vendor/lib/hw/tv_input.default.so
+vendor/lib/libamadec.so
+vendor/lib/libamaudioutils.so
+vendor/lib/libamavutils.so
+vendor/lib/libamavutils_alsa.so
+vendor/lib/libamffmpeg.vendor.so
+vendor/lib/libamffmpegcodec.so
+vendor/lib/libamgralloc_ext.so
+vendor/lib/libamlaudiorc.so
+vendor/lib/libammediaext.so
+vendor/lib/libam_adp.so
+vendor/lib/libam_mw.so
+vendor/lib/libavenhancements.so
+vendor/lib/libdatachunkqueue_alt.so
+vendor/lib/libdisplaysetting.so
+vendor/lib/libdroidaudiospdif.so
+vendor/lib/libdroidblkid.so
+vendor/lib/libdroiduuid.so
+vendor/lib/libfaad.so
+vendor/lib/libfpscalculator_alt.so
+vendor/lib/libge2d.so
+vendor/lib/libhdmicec.so
+vendor/lib/libhdmicec_jni.so
+vendor/lib/libhwminijail.so
+vendor/lib/libicuuc_vendor.so
+vendor/lib/libjniuevent.so
+vendor/lib/libmad.so
+vendor/lib/libms12api.so
+vendor/lib/libOmxAudio.so
+vendor/lib/libOmxBase.so
+vendor/lib/libOmxCoreSw.so
+vendor/lib/libOmxVideo.so
+vendor/lib/libomx_av_core_alt.so
+vendor/lib/libomx_clock_utils_alt.so
+vendor/lib/libomx_framework_alt.so
+vendor/lib/libomx_timed_task_queue_alt.so
+vendor/lib/libomx_worker_peer_alt.so
+vendor/lib/liboptimization.so
+vendor/lib/libplayready.so
+vendor/lib/libpqcontrol.so
+vendor/lib/libprovision.so
+vendor/lib/libremotecontrolserver.so
+vendor/lib/libremotecontrol_jni.so
+vendor/lib/libsecmem.so
+vendor/lib/libstagefright_soft_amsoftdec.so
+vendor/lib/libsubjni.so
+vendor/lib/libsystemcontrolclient.so
+vendor/lib/libsystemcontrolservice.so
+vendor/lib/libsystemcontrol_jni.so
+vendor/lib/libteec.so
+vendor/lib/libtee_load_video_fw.so
+vendor/lib/libthreadworker_alt.so
+vendor/lib/libtvbinder.so
+vendor/lib/libtvsubtitle_tv.so
+vendor/lib/libtv_jni.so
+vendor/lib/libwifi-hal-common-ext.so
+vendor/lib/libwifi-hal.so
+vendor/lib/libwifi-multihal.so
+vendor/lib/libwifi-multiwifi.so
+vendor/lib/libzvbi.so
+vendor/lib/optee.ko
+vendor/lib/optee_armtz.ko
+vendor/lib/soundfx/libavl.so
+vendor/lib/soundfx/libbalance.so
+vendor/lib/soundfx/libhpeqwrapper.so
+vendor/lib/soundfx/libsrswrapper.so
+vendor/lib/soundfx/libtreblebasswrapper.so
+vendor/lib/soundfx/libvirtualsurround.so
+vendor/lib/teetz/00d1ca22-1764-4e35-90aa-5b8c12630764.ta
+vendor/lib/teetz/2c1a33c0-44cc-11e5-bc3b0002a5d5c51b.ta
+vendor/lib/teetz/526fc4fc-7ee6-4a12-96e3-83da9565bce8.ta
+vendor/lib/teetz/8efb1e1c-37e5-4326-a5d68c33726c7d57.ta
+vendor/lib/teetz/9a04f079-9840-4286-ab92e65be0885f95.ta
+vendor/lib/teetz/e043cde0-61d0-11e5-9c260002a5d5c51b.ta
+vendor/lib/teetz/e92a43ab-b4c8-4450-aa12b1516259613b.ta
+vendor/lib/teetz/ff2a4bea-ef6d-11e6-89ccd4ae52a7b3b3.ta
+vendor/lib/vendor.amlogic.hardware.droidvold@1.0.so
+vendor/lib/vendor.amlogic.hardware.hdmicec@1.0.so
+vendor/lib/vendor.amlogic.hardware.remotecontrol@1.0.so
+vendor/lib/vendor.amlogic.hardware.systemcontrol@1.0.so
+vendor/lib/vendor.amlogic.hardware.tvserver@1.0.so
+vendor/package_config/config
+-vendor/priv-app/droidlogic-res/droidlogic-res.apk
+vendor/xbin/busybox
