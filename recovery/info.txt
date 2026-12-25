@@ -1,0 +1,13 @@
+kernel: kernel
+dtb: dtb/
+header version: 1
+os_version: 9.0.0
+os_patch_level: 2021-01
+pagesize: 2048
+base: 0x01078000
+kernel_offset: 0x00008000
+ramdisk_offset: -0x0078000
+second_offset: -0x0178000
+tags_offset: -0x1077f00
+board: ''
+cmdline: 'androidboot.dtbo_idx=0 otg_device=1 buildvariant=user'
